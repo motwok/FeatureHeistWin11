@@ -1,4 +1,5 @@
 #Requires -RunAsAdministrator
+
 <#
 .SYNOPSIS
     Extracts the LBFO driver (MsLbfoProvider) with the smallest Microsoft catalogs listing its files.

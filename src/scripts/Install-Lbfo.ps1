@@ -1,4 +1,5 @@
 #Requires -RunAsAdministrator
+
 <#
 .SYNOPSIS
     Installs the LBFO driver (NIC teaming): catalogs, driver, service, NetCfg component ms_lbfo.
