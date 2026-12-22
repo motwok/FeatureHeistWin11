@@ -12,11 +12,18 @@ does can also be done without its dialogs.
 
 ## Known limitations
 
+- **Installer with a screen reader:** on the page for the Windows Server medium, the field for the ISO is
+  announced as "WixUI_Bmp_Banner" and the field for the folder without a name. Both buttons next to them are
+  announced only as "Browse". The order is: ISO, its button, folder, its button. Workaround: the installation
+  without dialogs.
+- **Installer with a dark contrast theme:** the headings of all pages and the text of the first and last page
+  are white on a white picture and cannot be read. The buttons, lists and other text are readable. Workaround:
+  a light theme, or the installation without dialogs.
 - **`LbfoAdmin.exe`:** the window for NIC teaming is a Microsoft program from Windows Server. Barriers in it
   cannot be fixed here.
 - **Translations:** English and German are written by hand, all other languages are machine-translated.
 - **Diagrams:** the documentation contains Mermaid diagrams, which screen readers may not read in a useful
-  way. If the text around a diagram does not say the same, please report it.
+  way. The text around each diagram says the same; if something is missing there, please report it.
 - **Language:** the documentation is in English only.
 
 ## Reporting a barrier
@@ -43,9 +50,13 @@ sends to a braille display:
 
 - First two dialogs of the installer on a computer where Feature Heist is already installed, and the cancel
   dialog: all controls are reachable with Tab and announced with name and type.
+- Dialogs of a first installation up to the button "Install", the cancel dialog and the page after a failed
+  installation: all controls are reachable with Tab, with the limitation named above.
+- Installer with the contrast theme "High Contrast Black": usable with the limitation named above. With 200 %
+  scaling: all text is complete and readable.
 
-The dialogs of a first installation were not tested. No other screen reader and no physical braille display
-has been tested, and no conformance with a standard such as WCAG is claimed. Reports about what works and
+A successful installation was not tested. No other screen reader and no physical braille display has been
+tested, and no conformance with a standard such as WCAG is claimed. Reports about what works and
 what does not are welcome.
 
 ## Contributing

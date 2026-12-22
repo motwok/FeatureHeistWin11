@@ -48,7 +48,8 @@ flowchart LR
 2. The Build workflow runs lint and tests and builds the package.
 3. The **package check** verifies that the ZIP contains every product script, no repo-only script and
    no binary (no `.sys`, `.cat`,
-   `.mum`, `.cab`, images or executables). If any check fails, there is no release.
+   `.mum`, `.cab`, images or executables). If any check fails, there is no release
+   and GitHub notifies the maintainer.
 4. On success the release `vX.Y.Z` is published with notes generated from the merged pull requests and
    the assets `FeatureHeist-X.Y.Z-scripts.zip` and `FeatureHeist-X.Y.Z.msi` are attached. Tag, release
    and assets always belong to the same commit.
