@@ -13,7 +13,8 @@ does can also be done without its dialogs.
 ## Known limitations
 
 - **Installer with a screen reader:** on the page for the Windows Server medium, the buttons next to both
-  fields are announced only as "Browse". Each one follows its field in the tab order.
+  fields are announced only as "Browse". Each one follows its field in the tab order. In the
+  window for choosing a folder, the field "Folder name" has no name; it is a standard dialog.
 - **`LbfoAdmin.exe`:** the window for NIC teaming is a Microsoft program from Windows Server. Barriers in it
   cannot be fixed here.
 - **Translations:** English and German are written by hand, all other languages are machine-translated.
