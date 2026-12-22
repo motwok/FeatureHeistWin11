@@ -39,9 +39,9 @@ tell anything about a disability. Helpful, as far as you can:
 Screenshots and recordings are optional. If a required field of the form does not fit, write "n/a".
 
 Reports get the
-[`accessibility`](https://github.com/motwok/FeatureHeistWin11/issues?q=is%3Aissue+label%3Aaccessibility) label. If
-there is a workaround, it is posted in the issue. This is a single-maintainer project, so there is no
-promised time for a fix.
+[`accessibility`](https://github.com/motwok/FeatureHeistWin11/issues?q=is%3Aissue+label%3Aaccessibility)
+label. If there is a workaround, it is posted in the issue. This is a single-maintainer project, so there is
+no promised time for a fix.
 
 ## Tested environments
 
