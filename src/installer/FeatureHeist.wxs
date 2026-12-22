@@ -13,6 +13,17 @@
     <Property Id="ARPPRODUCTICON" Value="FeatureHeist.ico" />
     <WixVariable Id="WixUIBannerBmp" Value="$(sys.SOURCEFILEDIR)art\banner.bmp" />
     <WixVariable Id="WixUIDialogBmp" Value="$(sys.SOURCEFILEDIR)art\dialog.bmp" />
+    <!-- The pictures are white: in high contrast the text on them would be invisible. -->
+    <Property Id="HIGHCONTRAST">
+      <RegistrySearch Root="HKCU" Key="Control Panel\Accessibility\HighContrast" Name="Flags" Type="raw" />
+    </Property>
+    <SetProperty Id="BannerBmp" Value="WixUI_Bmp_Banner" After="AppSearch" Sequence="ui"
+                 Condition="NOT (HIGHCONTRAST &gt;&lt; 1)" />
+    <SetProperty Id="DialogBmp" Value="WixUI_Bmp_Dialog" After="SetBannerBmp" Sequence="ui"
+                 Condition="NOT (HIGHCONTRAST &gt;&lt; 1)" />
+    <InstallUISequence>
+      <Show Dialog="override PrepareDlg" After="SetDialogBmp" />
+    </InstallUISequence>
     <Property Id="ARPURLINFOABOUT" Value="https://github.com/motwok/FeatureHeistWin11" />
     <Property Id="ARPHELPLINK" Value="https://github.com/motwok/FeatureHeistWin11/blob/master/SUPPORT.md" />
     <Property Id="ISO" Secure="yes" />
@@ -125,7 +136,8 @@
         <Control Id="BottomLine" Type="Line" X="0" Y="234" Width="370" Height="0" />
         <Control Id="Title" Type="Text" X="15" Y="6" Width="300" Height="15" Transparent="yes" NoPrefix="yes" Text="{\WixUI_Font_Title}!(loc.SrcTitle)" />
         <Control Id="Description" Type="Text" X="25" Y="21" Width="290" Height="22" Transparent="yes" NoPrefix="yes" Text="!(loc.SrcDesc)" />
-        <Control Id="IsoLabel" Type="Text" X="20" Y="54" Width="330" Height="22" NoPrefix="yes" Text="!(loc.SrcIso)" />
+        <!-- in the tab order: a screen reader takes the text before a field as its name -->
+        <Control Id="IsoLabel" Type="Text" X="20" Y="54" Width="330" Height="22" TabSkip="no" NoPrefix="yes" Text="!(loc.SrcIso)" />
         <Control Id="IsoEdit" Type="Edit" X="20" Y="78" Width="262" Height="18" Property="ISO" />
         <Control Id="IsoBrowse" Type="PushButton" X="287" Y="77" Width="63" Height="20" Text="!(loc.SrcBrowse)">
           <Publish Event="DoAction" Value="FhBrowseIso" Order="1" />
@@ -137,7 +149,8 @@
           <?endif?>
         </Control>
         <Control Id="PayloadLabel" Type="Text" X="20" Y="104" Width="330" Height="22" NoPrefix="yes" Text="!(loc.SrcPayload)" />
-        <Control Id="PayloadEdit" Type="PathEdit" X="20" Y="128" Width="262" Height="18" Property="PAYLOADDIR" Indirect="no" />
+        <!-- PathEdit does not show Text, a screen reader reads it as the name -->
+        <Control Id="PayloadEdit" Type="PathEdit" X="20" Y="128" Width="262" Height="18" Property="PAYLOADDIR" Indirect="no" Text="!(loc.SrcPayload)" />
         <Control Id="PayloadBrowse" Type="PushButton" X="287" Y="127" Width="63" Height="20" Text="!(loc.SrcBrowse)">
           <Publish Property="_BrowseProperty" Value="PAYLOADDIR" Order="1" />
           <Publish Event="SpawnDialog" Value="BrowseDlg" Order="2" />
