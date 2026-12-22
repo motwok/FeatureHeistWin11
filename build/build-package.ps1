@@ -80,6 +80,7 @@ $uiFallback = @{ 'en-GB' = 'en-US'; 'es-MX' = 'es-ES'; 'fr-CA' = 'fr-FR'; 'sr-La
 foreach ($c in $cultures) {
     $o = Join-Path $work "$c.msi"
     $a = @('build', '-acceptEula', 'wix7', $wxs, '-arch', 'x64', '-culture', $c, '-loc', "src\installer\$c.wxl",
+        '-loc', 'src\installer\art\bitmaps.wxl',
         '-d', "Version=$Version", '-d', "ProductCode=$productCode", '-d', "Scripts=$scripts", '-o', $o)
     if ($uiFallback[$c]) { $a += '-culture', $uiFallback[$c] }
     foreach ($e in $ext) { $a += '-ext', $e }
