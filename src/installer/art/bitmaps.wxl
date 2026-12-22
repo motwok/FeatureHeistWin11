@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The pictures of the standard dialogs as properties, so that they can be left out in high contrast. -->
 <WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl">
-  <String Id="BrowseDlgBannerBitmap" Value="[BannerBmp]" />
-  <String Id="CustomizeDlgBannerBitmap" Value="[BannerBmp]" />
-  <String Id="DiskCostDlgBannerBitmap" Value="[BannerBmp]" />
-  <String Id="ExitDialogBitmap" Value="[DialogBmp]" />
-  <String Id="FatalErrorBitmap" Value="[DialogBmp]" />
-  <String Id="FilesInUseBannerBitmap" Value="[BannerBmp]" />
-  <String Id="MaintenanceTypeDlgBannerBitmap" Value="[BannerBmp]" />
-  <String Id="MaintenanceWelcomeDlgBitmap" Value="[DialogBmp]" />
-  <String Id="MsiRMFilesInUseBannerBitmap" Value="[BannerBmp]" />
-  <String Id="OutOfDiskDlgBannerBitmap" Value="[BannerBmp]" />
-  <String Id="OutOfRbDiskDlgBannerBitmap" Value="[BannerBmp]" />
-  <String Id="PrepareDlgBitmap" Value="[DialogBmp]" />
-  <String Id="ProgressDlgBannerBitmap" Value="[BannerBmp]" />
-  <String Id="ResumeDlgBitmap" Value="[DialogBmp]" />
-  <String Id="UserExitBitmap" Value="[DialogBmp]" />
-  <String Id="VerifyReadyDlgBannerBitmap" Value="[BannerBmp]" />
-  <String Id="WelcomeDlgBitmap" Value="[DialogBmp]" />
+  <String Id="BrowseDlgBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="CustomizeDlgBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="DiskCostDlgBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="ExitDialogBitmap" Overridable="yes" Value="[DialogBmp]" />
+  <String Id="FatalErrorBitmap" Overridable="yes" Value="[DialogBmp]" />
+  <String Id="FilesInUseBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="MaintenanceTypeDlgBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="MaintenanceWelcomeDlgBitmap" Overridable="yes" Value="[DialogBmp]" />
+  <String Id="MsiRMFilesInUseBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="OutOfDiskDlgBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="OutOfRbDiskDlgBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="PrepareDlgBitmap" Overridable="yes" Value="[DialogBmp]" />
+  <String Id="ProgressDlgBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="ResumeDlgBitmap" Overridable="yes" Value="[DialogBmp]" />
+  <String Id="UserExitBitmap" Overridable="yes" Value="[DialogBmp]" />
+  <String Id="VerifyReadyDlgBannerBitmap" Overridable="yes" Value="[BannerBmp]" />
+  <String Id="WelcomeDlgBitmap" Overridable="yes" Value="[DialogBmp]" />
 </WixLocalization>
