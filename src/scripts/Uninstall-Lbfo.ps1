@@ -1,4 +1,5 @@
 #Requires -RunAsAdministrator
+
 <#
 .SYNOPSIS
     Removes the LBFO driver installed by Install-Lbfo.ps1.

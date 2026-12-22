@@ -20,6 +20,12 @@ AfterAll {
     if (Test-Path $TestReg) { Remove-Item $TestReg -Recurse -Force }
 }
 
+Describe 'Help' {
+    It 'is found by Get-Help for <_.Name>' -ForEach (Get-ChildItem (Join-Path $PSScriptRoot '..\src\scripts\*.ps1')) {
+        (Get-Help $_.FullName).Synopsis | Should -Not -Match ([regex]::Escape($_.Name))
+    }
+}
+
 Describe 'Scripts' {
     BeforeEach {
         $data = Reset-FhTest
