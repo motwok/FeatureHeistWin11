@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Dosyalar, ayn&#305; derlemeye sahip Windows Server medyan&#305;zdan ay&#305;klan&#305;r." />
   <String Id="SrcIso" Value="Windows Server ISO, install.wim veya s&#252;r&#252;c&#252;. Dosyalar daha &#246;nce ay&#305;kland&#305;ysa bo&#351; b&#305;rak&#305;n." />
   <String Id="SrcPayload" Value="Ay&#305;klanan dosyalar i&#231;in klas&#246;r veya daha &#246;nce ay&#305;klanm&#305;&#351; dosyalar&#305;n bulundu&#287;u klas&#246;r:" />
-  <String Id="SrcBrowse" Value="&amp;G&#246;zat..." />
+  <String Id="SrcBrowseIso" Value="IS&amp;O se&#231;..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Klas&#246;r se&#231;..." />
+  <String Id="SrcMissing" Value="Windows Server dosyalar&#305; bulunamad&#305;. Bir Windows Server ISO, install.wim veya s&#252;r&#252;c&#252; girin ya da daha &#246;nce ay&#305;klanm&#305;&#351; dosyalar&#305;n bulundu&#287;u bir klas&#246;r se&#231;in." />
   <String Id="SrcClaim" Value="MPIO: MSDSM ile otomatik sahiplenme" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (yerel SAS disklerini, muhtemelen sistem diskini de sahiplenir)" />

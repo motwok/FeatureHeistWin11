@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Failai i&#353;skleid&#382;iami i&#353; j&#363;s&#371; tos pa&#269;ios versijos Windows Server laikmenos." />
   <String Id="SrcIso" Value="Windows Server ISO, install.wim arba diskas. Palikite tu&#353;&#269;i&#261;, jei failai jau i&#353;skleisti." />
   <String Id="SrcPayload" Value="Aplankas i&#353;skleistiems failams arba aplankas su anks&#269;iau i&#353;skleistais failais:" />
-  <String Id="SrcBrowse" Value="&amp;Nar&#353;yti..." />
+  <String Id="SrcBrowseIso" Value="Pasirinkti IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Pasirinkti aplank&#261;..." />
+  <String Id="SrcMissing" Value="Windows Server fail&#371; nerasta. Nurodykite Windows Server ISO, install.wim arba disk&#261;, arba pasirinkite aplank&#261; su anks&#269;iau i&#353;skleistais failais." />
   <String Id="SrcClaim" Value="MPIO: automatinis per&#279;mimas naudojant MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (perima ir vietinius SAS diskus, galb&#363;t ir sistemos disk&#261;)" />

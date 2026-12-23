@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Filerna extraheras fr&#229;n ditt Windows Server-media med samma version." />
   <String Id="SrcIso" Value="Windows Server-ISO, install.wim eller enhet. L&#228;mna tomt om filerna redan har extraherats." />
   <String Id="SrcPayload" Value="Mapp f&#246;r de extraherade filerna, eller mapp med tidigare extraherade filer:" />
-  <String Id="SrcBrowse" Value="&amp;Bl&#228;ddra..." />
+  <String Id="SrcBrowseIso" Value="V&#228;lj IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;V&#228;lj mapp..." />
+  <String Id="SrcMissing" Value="Inga Windows Server-filer hittades. Ange en Windows Server-ISO, install.wim eller enhet, eller v&#228;lj en mapp med tidigare extraherade filer." />
   <String Id="SrcClaim" Value="MPIO: automatiskt anspr&#229;k av MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (g&#246;r &#228;ven anspr&#229;k p&#229; lokala SAS-diskar, eventuellt systemdisken)" />

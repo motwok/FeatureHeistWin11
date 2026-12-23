@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Fi&#351;ierele sunt extrase de pe suportul Windows Server cu aceea&#351;i versiune de compilare." />
   <String Id="SrcIso" Value="ISO Windows Server, install.wim sau unitate. L&#259;sa&#355;i gol dac&#259; fi&#351;ierele au fost deja extrase." />
   <String Id="SrcPayload" Value="Folder pentru fi&#351;ierele extrase sau folder cu fi&#351;iere extrase anterior:" />
-  <String Id="SrcBrowse" Value="&amp;R&#259;sfoire..." />
+  <String Id="SrcBrowseIso" Value="Alegere IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Alegere folder..." />
+  <String Id="SrcMissing" Value="Nu s-au g&#259;sit fi&#351;iere Windows Server. Introduce&#355;i un ISO Windows Server, un install.wim sau o unitate, sau alege&#355;i un folder cu fi&#351;iere extrase anterior." />
   <String Id="SrcClaim" Value="MPIO: revendicare automat&#259; de c&#259;tre MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (revendic&#259; &#351;i discurile SAS locale, posibil discul de sistem)" />

@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Tiedostot puretaan saman koontiversion Windows Server -tallennusv&#228;lineelt&#228;si." />
   <String Id="SrcIso" Value="Windows Server -ISO, install.wim tai asema. J&#228;t&#228; tyhj&#228;ksi, jos tiedostot on jo purettu." />
   <String Id="SrcPayload" Value="Kansio purettaville tiedostoille tai kansio, jossa on aiemmin puretut tiedostot:" />
-  <String Id="SrcBrowse" Value="&amp;Selaa..." />
+  <String Id="SrcBrowseIso" Value="Valitse IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Valitse kansio..." />
+  <String Id="SrcMissing" Value="Windows Server -tiedostoja ei l&#246;ytynyt. Anna Windows Server -ISO, install.wim tai asema, tai valitse kansio, jossa on aiemmin puretut tiedostot." />
   <String Id="SrcClaim" Value="MPIO: MSDSM:n automaattinen k&#228;ytt&#246;&#246;notto" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (ottaa k&#228;ytt&#246;&#246;n my&#246;s paikalliset SAS-levyt, mahdollisesti j&#228;rjestelm&#228;levyn)" />

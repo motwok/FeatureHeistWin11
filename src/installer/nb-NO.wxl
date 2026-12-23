@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Filene pakkes ut fra Windows Server-mediet ditt med samme build." />
   <String Id="SrcIso" Value="Windows Server-ISO, install.wim eller stasjon. La feltet st&#229; tomt hvis filene allerede er pakket ut." />
   <String Id="SrcPayload" Value="Mappe for de utpakkede filene, eller mappe med tidligere utpakkede filer:" />
-  <String Id="SrcBrowse" Value="&amp;Bla gjennom..." />
+  <String Id="SrcBrowseIso" Value="Velg IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Velg mappe..." />
+  <String Id="SrcMissing" Value="Fant ingen Windows Server-filer. Angi en Windows Server-ISO, install.wim eller stasjon, eller velg en mappe med tidligere utpakkede filer." />
   <String Id="SrcClaim" Value="MPIO: automatisk overtakelse av MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (overtar ogs&#229; lokale SAS-disker, muligens systemdisken)" />

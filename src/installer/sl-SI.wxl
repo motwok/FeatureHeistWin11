@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Datoteke se raz&#353;irijo z va&#353;ega nosilca za Windows Server iste razli&#269;ice." />
   <String Id="SrcIso" Value="ISO za Windows Server, install.wim ali pogon. Pustite prazno, &#269;e so datoteke &#382;e raz&#353;irjene." />
   <String Id="SrcPayload" Value="Mapa za raz&#353;irjene datoteke ali mapa s prej raz&#353;irjenimi datotekami:" />
-  <String Id="SrcBrowse" Value="&amp;Prebrskaj..." />
+  <String Id="SrcBrowseIso" Value="Izberi IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="I&amp;zberi mapo..." />
+  <String Id="SrcMissing" Value="Datotek sistema Windows Server ni bilo mogo&#269;e najti. Vnesite ISO za Windows Server, install.wim ali pogon ali izberite mapo s prej raz&#353;irjenimi datotekami." />
   <String Id="SrcClaim" Value="MPIO: samodejni prevzem prek MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (prevzame tudi lokalne diske SAS, morda sistemski disk)" />

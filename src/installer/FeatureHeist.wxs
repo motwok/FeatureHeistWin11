@@ -100,6 +100,8 @@
     <CustomAction Id="FhForeignOnly" Error="!(loc.ForeignOnly)" />
     <Binary Id="FhCa" SourceFile="$(sys.SOURCEFILEDIR)ca\bin\x64\Release\net472\FeatureHeist.Ca.CA.dll" />
     <CustomAction Id="FhBrowseIso" BinaryRef="FhCa" DllEntry="BrowseIso" Execute="immediate" Return="ignore" />
+    <CustomAction Id="FhBrowseFolder" BinaryRef="FhCa" DllEntry="BrowseFolder" Execute="immediate" Return="ignore" />
+    <CustomAction Id="FhCheckSource" BinaryRef="FhCa" DllEntry="CheckSource" Execute="immediate" Return="ignore" />
     <CustomAction Id="FhInstall" BinaryRef="Wix4UtilCA_X64" DllEntry="WixQuietExec" Execute="deferred" Impersonate="no" Return="check" />
 
     <InstallExecuteSequence>
@@ -138,8 +140,8 @@
         <Control Id="Description" Type="Text" X="25" Y="21" Width="290" Height="22" Transparent="yes" NoPrefix="yes" Text="!(loc.SrcDesc)" />
         <!-- in the tab order: a screen reader takes the text before a field as its name -->
         <Control Id="IsoLabel" Type="Text" X="20" Y="54" Width="330" Height="22" TabSkip="no" NoPrefix="yes" Text="!(loc.SrcIso)" />
-        <Control Id="IsoEdit" Type="Edit" X="20" Y="78" Width="262" Height="18" Property="ISO" />
-        <Control Id="IsoBrowse" Type="PushButton" X="287" Y="77" Width="63" Height="20" Text="!(loc.SrcBrowse)">
+        <Control Id="IsoEdit" Type="Edit" X="20" Y="78" Width="210" Height="18" Property="ISO" />
+        <Control Id="IsoBrowse" Type="PushButton" X="235" Y="77" Width="115" Height="20" Text="!(loc.SrcBrowseIso)">
           <Publish Event="DoAction" Value="FhBrowseIso" Order="1" />
           <Publish Property="ISO" Value="[FH_ISO_NEW]" Order="2" Condition="FH_ISO_NEW" />
           <?if $(var.Dlg) = "SourceDlg" ?>
@@ -150,10 +152,17 @@
         </Control>
         <Control Id="PayloadLabel" Type="Text" X="20" Y="104" Width="330" Height="22" NoPrefix="yes" Text="!(loc.SrcPayload)" />
         <!-- PathEdit does not show Text, a screen reader reads it as the name -->
-        <Control Id="PayloadEdit" Type="PathEdit" X="20" Y="128" Width="262" Height="18" Property="PAYLOADDIR" Indirect="no" Text="!(loc.SrcPayload)" />
-        <Control Id="PayloadBrowse" Type="PushButton" X="287" Y="127" Width="63" Height="20" Text="!(loc.SrcBrowse)">
-          <Publish Property="_BrowseProperty" Value="PAYLOADDIR" Order="1" />
-          <Publish Event="SpawnDialog" Value="BrowseDlg" Order="2" />
+        <Control Id="PayloadEdit" Type="PathEdit" X="20" Y="128" Width="210" Height="18" Property="PAYLOADDIR" Indirect="no" Text="!(loc.SrcPayload)" />
+        <Control Id="PayloadBrowse" Type="PushButton" X="235" Y="127" Width="115" Height="20" Text="!(loc.SrcBrowseFolder)">
+          <Publish Property="FH_DIR_TITLE" Value="!(loc.SrcPayload)" Order="1" />
+          <Publish Event="DoAction" Value="FhBrowseFolder" Order="2" />
+          <Publish Property="PAYLOADDIR" Value="[FH_DIR_NEW]" Order="3" Condition="FH_DIR_NEW" />
+          <Publish Event="SetTargetPath" Value="PAYLOADDIR" Order="4" Condition="FH_DIR_NEW" />
+          <?if $(var.Dlg) = "SourceDlg" ?>
+          <Publish Event="NewDialog" Value="SourceDlg2" Order="5" Condition="FH_DIR_NEW" />
+          <?else?>
+          <Publish Event="NewDialog" Value="SourceDlg" Order="5" Condition="FH_DIR_NEW" />
+          <?endif?>
         </Control>
         <Control Id="ClaimLabel" Type="Text" X="20" Y="158" Width="330" Height="12" NoPrefix="yes" Text="!(loc.SrcClaim)" />
         <?if $(var.Dlg) = "SourceDlg" ?>
@@ -171,8 +180,17 @@
         </Control>
       </Dialog>
       <Publish Dialog="$(var.Dlg)" Control="Back" Event="NewDialog" Value="CustomizeDlg" />
-      <Publish Dialog="$(var.Dlg)" Control="Next" Event="NewDialog" Value="VerifyReadyDlg" />
+      <Publish Dialog="$(var.Dlg)" Control="Next" Event="DoAction" Value="FhCheckSource" Order="1" />
+      <Publish Dialog="$(var.Dlg)" Control="Next" Event="SpawnDialog" Value="FhNoSourceDlg" Order="2" Condition="FH_SRC_MISSING" />
+      <Publish Dialog="$(var.Dlg)" Control="Next" Event="NewDialog" Value="VerifyReadyDlg" Order="3" Condition="NOT FH_SRC_MISSING" />
       <?endforeach?>
+
+      <Dialog Id="FhNoSourceDlg" Width="300" Height="140" Title="!(loc.CustomizeDlg_Title)">
+        <Control Id="Text" Type="Text" X="15" Y="12" Width="270" Height="96" NoPrefix="yes" Text="!(loc.SrcMissing)" />
+        <Control Id="OK" Type="PushButton" X="122" Y="115" Width="56" Height="17" Default="yes" Cancel="yes" Text="!(loc.WixUIOK)">
+          <Publish Event="EndDialog" Value="Return" />
+        </Control>
+      </Dialog>
 
       <!-- LBFO installed by another tool: skip it or cancel; alone it cannot be installed -->
       <Dialog Id="FhForeignDlg" Width="370" Height="270" Title="!(loc.CustomizeDlg_Title)">

@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Die Dateien werden aus Ihrem Windows Server-Medium desselben Builds extrahiert." />
   <String Id="SrcIso" Value="Windows Server-ISO, install.wim oder Laufwerk. Leer lassen, wenn die Dateien schon extrahiert sind." />
   <String Id="SrcPayload" Value="Ordner f&#252;r die extrahierten Dateien oder Ordner mit bereits extrahierten Dateien:" />
-  <String Id="SrcBrowse" Value="&amp;Durchsuchen..." />
+  <String Id="SrcBrowseIso" Value="IS&amp;O w&#228;hlen..." />
+  <String Id="SrcBrowseFolder" Value="O&amp;rdner w&#228;hlen..." />
+  <String Id="SrcMissing" Value="Es wurden keine Windows Server-Dateien gefunden. Geben Sie eine Windows Server-ISO, install.wim oder ein Laufwerk an, oder w&#228;hlen Sie einen Ordner mit bereits extrahierten Dateien." />
   <String Id="SrcClaim" Value="MPIO: automatische &#220;bernahme durch MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (&#252;bernimmt auch lokale SAS-Datentr&#228;ger, ggf. den Systemdatentr&#228;ger)" />

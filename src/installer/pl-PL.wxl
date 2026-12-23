@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Pliki s&#261; wyodr&#281;bniane z no&#347;nika Windows Server w tej samej kompilacji." />
   <String Id="SrcIso" Value="Obraz ISO systemu Windows Server, install.wim lub dysk. Pozostaw puste, je&#347;li pliki zosta&#322;y ju&#380; wyodr&#281;bnione." />
   <String Id="SrcPayload" Value="Folder na wyodr&#281;bnione pliki lub folder z wcze&#347;niej wyodr&#281;bnionymi plikami:" />
-  <String Id="SrcBrowse" Value="&amp;Przegl&#261;daj..." />
+  <String Id="SrcBrowseIso" Value="Wybierz IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Wybierz folder..." />
+  <String Id="SrcMissing" Value="Nie znaleziono plik&#243;w systemu Windows Server. Podaj obraz ISO systemu Windows Server, plik install.wim lub dysk albo wybierz folder z wcze&#347;niej wyodr&#281;bnionymi plikami." />
   <String Id="SrcClaim" Value="MPIO: automatyczne przejmowanie przez MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (przejmuje tak&#380;e lokalne dyski SAS, by&#263; mo&#380;e dysk systemowy)" />
