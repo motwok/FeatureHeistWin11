@@ -2,14 +2,14 @@
 
 [![Build](https://github.com/motwok/FeatureHeistWin11/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/motwok/FeatureHeistWin11/actions/workflows/build.yml)
 [![Release](https://img.shields.io/github/v/release/motwok/FeatureHeistWin11)](https://github.com/motwok/FeatureHeistWin11/releases/latest)
-![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)
+![Coverage: 100%](https://img.shields.io/badge/coverage-100%25-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-Windows%2011%20x64%20(26100)-blue)
-![PowerShell](https://img.shields.io/badge/PowerShell-5.1-blue)
-![MSI languages](https://img.shields.io/badge/MSI-38%20languages-blue)
-![Audience](https://img.shields.io/badge/audience-Windows%20admins%20%7C%20homelab-blueviolet)
-![Use](https://img.shields.io/badge/use-lab%20%26%20test%20only-orange)
+![PowerShell: 5.1](https://img.shields.io/badge/PowerShell-5.1-blue)
+![MSI languages: 38 languages](https://img.shields.io/badge/MSI-38%20languages-blue)
+![Audience: Windows admins, homelab](https://img.shields.io/badge/audience-Windows%20admins%20%7C%20homelab-blueviolet)
+![Use: lab & test only](https://img.shields.io/badge/use-lab%20%26%20test%20only-orange)
 [![License](https://img.shields.io/github/license/motwok/FeatureHeistWin11)](LICENSE)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/motwok)
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/motwok)
 
 Installs Windows Server features on Windows 11 that Microsoft does not ship for the client:
 
