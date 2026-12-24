@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Os ficheiros s&#227;o extra&#237;dos do seu suporte de dados do Windows Server da mesma compila&#231;&#227;o." />
   <String Id="SrcIso" Value="ISO do Windows Server, install.wim ou unidade. Deixe vazio se os ficheiros j&#225; foram extra&#237;dos." />
   <String Id="SrcPayload" Value="Pasta para os ficheiros extra&#237;dos ou pasta com ficheiros extra&#237;dos anteriormente:" />
-  <String Id="SrcBrowse" Value="&amp;Procurar..." />
+  <String Id="SrcBrowseIso" Value="Escolher IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Escolher pasta..." />
+  <String Id="SrcMissing" Value="N&#227;o foram encontrados ficheiros do Windows Server. Indique uma ISO do Windows Server, um install.wim ou uma unidade, ou escolha uma pasta com ficheiros extra&#237;dos anteriormente." />
   <String Id="SrcClaim" Value="MPIO: reivindica&#231;&#227;o autom&#225;tica pelo MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (tamb&#233;m reivindica discos SAS locais, possivelmente o disco do sistema)" />

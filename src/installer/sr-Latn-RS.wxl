@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Datoteke se izdvajaju sa va&#353;eg medijuma za Windows Server iste verzije." />
   <String Id="SrcIso" Value="ISO za Windows Server, install.wim ili disk. Ostavite prazno ako su datoteke ve&#263; izdvojene." />
   <String Id="SrcPayload" Value="Fascikla za izdvojene datoteke ili fascikla sa ranije izdvojenim datotekama:" />
-  <String Id="SrcBrowse" Value="&amp;Potra&#382;i..." />
+  <String Id="SrcBrowseIso" Value="Izaberi IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="I&amp;zaberi fasciklu..." />
+  <String Id="SrcMissing" Value="Nisu prona&#273;ene datoteke sistema Windows Server. Unesite ISO za Windows Server, install.wim ili disk ili izaberite fasciklu sa ranije izdvojenim datotekama." />
   <String Id="SrcClaim" Value="MPIO: automatsko preuzimanje pomo&#263;u MSDSM-a" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (preuzima i lokalne SAS diskove, mo&#382;da i sistemski disk)" />

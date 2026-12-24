@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Soubory se extrahuj&#237; z va&#353;eho m&#233;dia Windows Server se stejn&#253;m sestaven&#237;m." />
   <String Id="SrcIso" Value="ISO Windows Server, install.wim nebo jednotka. Ponechte pr&#225;zdn&#233;, pokud ji&#382; byly soubory extrahov&#225;ny." />
   <String Id="SrcPayload" Value="Slo&#382;ka pro extrahovan&#233; soubory nebo slo&#382;ka s d&#345;&#237;ve extrahovan&#253;mi soubory:" />
-  <String Id="SrcBrowse" Value="&amp;Proch&#225;zet..." />
+  <String Id="SrcBrowseIso" Value="Vybrat IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Vybrat slo&#382;ku..." />
+  <String Id="SrcMissing" Value="Nebyly nalezeny &#382;&#225;dn&#233; soubory syst&#233;mu Windows Server. Zadejte ISO Windows Server, install.wim nebo jednotku, nebo vyberte slo&#382;ku s d&#345;&#237;ve extrahovan&#253;mi soubory." />
   <String Id="SrcClaim" Value="MPIO: automatick&#233; p&#345;evzet&#237; pomoc&#237; MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (p&#345;evezme i m&#237;stn&#237; disky SAS, p&#345;&#237;padn&#283; syst&#233;mov&#253; disk)" />

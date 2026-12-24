@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="S&#250;bory sa extrahuj&#250; z v&#225;&#353;ho m&#233;dia Windows Server s rovnakou zostavou." />
   <String Id="SrcIso" Value="ISO Windows Server, install.wim alebo jednotka. Ak u&#382; boli s&#250;bory extrahovan&#233;, nechajte pr&#225;zdne." />
   <String Id="SrcPayload" Value="Prie&#269;inok pre extrahovan&#233; s&#250;bory alebo prie&#269;inok s predt&#253;m extrahovan&#253;mi s&#250;bormi:" />
-  <String Id="SrcBrowse" Value="&amp;Preh&#318;ad&#225;va&#357;..." />
+  <String Id="SrcBrowseIso" Value="Vybra&#357; IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Vybra&#357; prie&#269;inok..." />
+  <String Id="SrcMissing" Value="Nena&#353;li sa &#382;iadne s&#250;bory syst&#233;mu Windows Server. Zadajte ISO Windows Server, install.wim alebo jednotku, alebo vyberte prie&#269;inok s predt&#253;m extrahovan&#253;mi s&#250;bormi." />
   <String Id="SrcClaim" Value="MPIO: automatick&#233; prevzatie pomocou MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (prevezme aj lok&#225;lne disky SAS, pr&#237;padne syst&#233;mov&#253; disk)" />

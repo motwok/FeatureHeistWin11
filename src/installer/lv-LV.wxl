@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Faili tiek izg&#363;ti no j&#363;su t&#257;s pa&#353;as b&#363;v&#275;juma versijas Windows Server datu nes&#275;ja." />
   <String Id="SrcIso" Value="Windows Server ISO, install.wim vai disks. Atst&#257;jiet tuk&#353;u, ja faili jau ir izg&#363;ti." />
   <String Id="SrcPayload" Value="Mape izg&#363;tajiem failiem vai mape ar iepriek&#353; izg&#363;tiem failiem:" />
-  <String Id="SrcBrowse" Value="&amp;P&#257;rl&#363;kot..." />
+  <String Id="SrcBrowseIso" Value="Izv&#275;l&#275;ties IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="I&amp;zv&#275;l&#275;ties mapi..." />
+  <String Id="SrcMissing" Value="Windows Server faili netika atrasti. Nor&#257;diet Windows Server ISO, install.wim vai disku vai izv&#275;lieties mapi ar iepriek&#353; izg&#363;tiem failiem." />
   <String Id="SrcClaim" Value="MPIO: autom&#257;tiska p&#257;r&#326;em&#353;ana ar MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (p&#257;r&#326;em ar&#299; lok&#257;los SAS diskus, iesp&#275;jams, ar&#299; sist&#275;mas disku)" />

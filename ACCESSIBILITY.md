@@ -12,9 +12,8 @@ does can also be done without its dialogs.
 
 ## Known limitations
 
-- **Installer with a screen reader:** on the page for the Windows Server medium, the buttons next to both
-  fields are announced only as "Browse". Each one follows its field in the tab order. In the
-  window for choosing a folder, the field "Folder name" has no name; it is a standard dialog.
+- **Installer with Narrator:** the picture at the top of a page can be announced with its internal name,
+  "WixUI_Bmp_Banner". It is only decoration.
 - **`LbfoAdmin.exe`:** the window for NIC teaming is a Microsoft program from Windows Server. Barriers in it
   cannot be fixed here.
 - **Translations:** English and German are written by hand, all other languages are machine-translated.
@@ -47,9 +46,14 @@ sends to a braille display:
 - First two dialogs of the installer on a computer where Feature Heist is already installed, and the cancel
   dialog: all controls are reachable with Tab and announced with name and type.
 - Dialogs of a first installation up to the button "Install", the cancel dialog and the page after a failed
-  installation: all controls are reachable with Tab, with the limitation named above.
+  installation: all controls are reachable with Tab and announced with name and type.
 - Installer with the contrast theme "High Contrast Black" and with 200 % scaling: all text is complete and
   readable.
+
+Tested on 2026-12-23 with Narrator on Windows 11, using the text it speaks:
+
+- Page for the Windows Server medium, the message about a missing medium, the window for choosing a folder
+  and the cancel dialog: fields, buttons, check boxes and messages are announced.
 
 A successful installation was not tested. No other screen reader and no physical braille display has been
 tested, and no conformance with a standard such as WCAG is claimed. Reports about what works and

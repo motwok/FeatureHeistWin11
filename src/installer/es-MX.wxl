@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Los archivos se extraen de su medio de Windows Server de la misma compilaci&#243;n." />
   <String Id="SrcIso" Value="ISO de Windows Server, install.wim o unidad. D&#233;jelo vac&#237;o si los archivos ya se extrajeron." />
   <String Id="SrcPayload" Value="Carpeta para los archivos extra&#237;dos o carpeta con archivos extra&#237;dos anteriormente:" />
-  <String Id="SrcBrowse" Value="&amp;Examinar..." />
+  <String Id="SrcBrowseIso" Value="Elegir IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Elegir carpeta..." />
+  <String Id="SrcMissing" Value="No se encontraron archivos de Windows Server. Indique una ISO de Windows Server, un archivo install.wim o una unidad, o elija una carpeta con archivos extra&#237;dos anteriormente." />
   <String Id="SrcClaim" Value="MPIO: reclamaci&#243;n autom&#225;tica por MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (tambi&#233;n reclama discos SAS locales, posiblemente el disco del sistema)" />

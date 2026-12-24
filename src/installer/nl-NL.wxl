@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="De bestanden worden uitgepakt van uw Windows Server-medium met dezelfde build." />
   <String Id="SrcIso" Value="Windows Server-ISO, install.wim of station. Laat leeg als de bestanden al zijn uitgepakt." />
   <String Id="SrcPayload" Value="Map voor de uitgepakte bestanden, of map met eerder uitgepakte bestanden:" />
-  <String Id="SrcBrowse" Value="&amp;Bladeren..." />
+  <String Id="SrcBrowseIso" Value="IS&amp;O kiezen..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Map kiezen..." />
+  <String Id="SrcMissing" Value="Er zijn geen Windows Server-bestanden gevonden. Geef een Windows Server-ISO, install.wim of station op, of kies een map met eerder uitgepakte bestanden." />
   <String Id="SrcClaim" Value="MPIO: automatische claim door MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (claimt ook lokale SAS-schijven, mogelijk de systeemschijf)" />

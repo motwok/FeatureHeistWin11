@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Les fichiers sont extraits de votre support Windows Server de la m&#234;me build." />
   <String Id="SrcIso" Value="ISO de Windows Server, install.wim ou lecteur. Laissez vide si les fichiers ont d&#233;j&#224; &#233;t&#233; extraits." />
   <String Id="SrcPayload" Value="Dossier pour les fichiers extraits, ou dossier contenant des fichiers d&#233;j&#224; extraits :" />
-  <String Id="SrcBrowse" Value="&amp;Parcourir..." />
+  <String Id="SrcBrowseIso" Value="Choisir l'IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Choisir le dossier..." />
+  <String Id="SrcMissing" Value="Aucun fichier Windows Server n'a &#233;t&#233; trouv&#233;. Indiquez une ISO de Windows Server, un fichier install.wim ou un lecteur, ou choisissez un dossier contenant des fichiers d&#233;j&#224; extraits." />
   <String Id="SrcClaim" Value="MPIO : revendication automatique par MSDSM" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (revendique aussi les disques SAS locaux, &#233;ventuellement le disque syst&#232;me)" />

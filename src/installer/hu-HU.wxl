@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="A f&#225;jlok az azonos buildsz&#225;m&#250; Windows Server telep&#237;t&#337;adathordoz&#243;r&#243;l lesznek kibontva." />
   <String Id="SrcIso" Value="Windows Server ISO, install.wim vagy meghajt&#243;. Hagyja &#252;resen, ha a f&#225;jlok m&#225;r ki lettek bontva." />
   <String Id="SrcPayload" Value="Mappa a kibontott f&#225;jloknak, vagy kor&#225;bban kibontott f&#225;jlokat tartalmaz&#243; mappa:" />
-  <String Id="SrcBrowse" Value="&amp;Tall&#243;z&#225;s..." />
+  <String Id="SrcBrowseIso" Value="IS&amp;O kiv&#225;laszt&#225;sa..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Mappa kiv&#225;laszt&#225;sa..." />
+  <String Id="SrcMissing" Value="Nem tal&#225;lhat&#243;k Windows Server-f&#225;jlok. Adjon meg egy Windows Server ISO-t, install.wim f&#225;jlt vagy meghajt&#243;t, vagy v&#225;lasszon egy kor&#225;bban kibontott f&#225;jlokat tartalmaz&#243; mapp&#225;t." />
   <String Id="SrcClaim" Value="MPIO: automatikus ig&#233;nyl&#233;s az MSDSM &#225;ltal" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (a helyi SAS-lemezeket is ig&#233;nyli, ak&#225;r a rendszerlemezt is)" />

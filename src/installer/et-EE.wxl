@@ -14,7 +14,9 @@
   <String Id="SrcDesc" Value="Failid ekstraktitakse sama j&#228;rguga Windows Serveri andmekandjalt." />
   <String Id="SrcIso" Value="Windows Serveri ISO, install.wim v&#245;i draiv. J&#228;tke t&#252;hjaks, kui failid on juba ekstraktitud." />
   <String Id="SrcPayload" Value="Kaust ekstraktitud failide jaoks v&#245;i kaust varem ekstraktitud failidega:" />
-  <String Id="SrcBrowse" Value="&amp;Sirvi..." />
+  <String Id="SrcBrowseIso" Value="Vali IS&amp;O..." />
+  <String Id="SrcBrowseFolder" Value="&amp;Vali kaust..." />
+  <String Id="SrcMissing" Value="Windows Serveri faile ei leitud. Sisestage Windows Serveri ISO, install.wim v&#245;i draiv v&#245;i valige kaust varem ekstraktitud failidega." />
   <String Id="SrcClaim" Value="MPIO: automaatne &#252;lev&#245;tmine MSDSM-i poolt" />
   <String Id="SrcClaimIscsi" Value="&amp;iSCSI" />
   <String Id="SrcClaimSas" Value="&amp;SAS (v&#245;tab &#252;le ka kohalikud SAS-kettad, v&#245;imalik et ka s&#252;steemiketta)" />
